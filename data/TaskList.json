@@ -1,0 +1,17 @@
+[
+    {
+        "task": "Learn React Native basics"
+    },
+    {
+        "task": "Build simple Task Manager UI"
+    },
+    {
+        "task": "Create Node.js REST API"
+    },
+    {
+        "task": "Connect MongoDB using Mongoose"
+    },
+    {
+        "task": "Test API using Postman"
+    }
+]
